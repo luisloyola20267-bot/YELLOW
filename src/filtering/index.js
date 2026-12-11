@@ -2,7 +2,7 @@ import net from "node:net";
 import { packet } from "@mercuryworkshop/wisp-js/server";
 import { AdguardFilter } from "./adguard.js";
 import { resolveFamilies } from "./cloudflare.js";
-import { LookupError, isPublicAddress, normalizeHostname, systemLookup } from "./network.js";
+import { isPublicAddress, LookupError, normalizeHostname, systemLookup } from "./network.js";
 
 const reportingClasses = new WeakSet();
 
